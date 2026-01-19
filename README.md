@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on myself <br>I'm looking for help on SQL & Python <br>I'm presently learning Financial Modeling<br>Ask me anything<br>
+👨🏽‍💻I'm currently working on myself <br>🤝I'm looking for help on SQL & Python <br>📝I'm presently learning Financial Modeling<br>Ask me anything<br>
 
 
 ## 🌐 Socials:
